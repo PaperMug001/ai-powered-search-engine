@@ -1,7 +1,7 @@
 # SQL Query Generator (AI-powered)
 
 This tool converts natural language into SQL queries for any SQLite database.
-It uses [OpenRouter](https://openrouter.ai/) models to translate user input into valid SQL.
+It uses [OpenRouter](https://openrouter.ai/) models to translate user input into valid SQL. This can be used for searching without needing a search algorithm.
 
 ## Setup
 
