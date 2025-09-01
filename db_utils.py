@@ -28,7 +28,7 @@ def run_sql(db_path, sql, params=None, fetch=False):
         
         conn.commit()
     except sqlite3.Error as e:
-        print("SQL error:", e)
+        return e
     finally:
         conn.close()
     
