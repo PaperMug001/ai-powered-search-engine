@@ -34,7 +34,7 @@ def run_sql(db_path, sql, params=None, fetch=False):
     
     return result
 
-# Schema inspection helper
+# Schema inspection helper (excluding 'content' column)
 def get_schema_info(db_path):
     schema = {}
     conn = sqlite3.connect(db_path)
@@ -45,7 +45,7 @@ def get_schema_info(db_path):
     
     for table in tables:
         cursor.execute(f"PRAGMA table_info({table});")
-        columns = [col[1] for col in cursor.fetchall()]
+        columns = [col[1] for col in cursor.fetchall() if col[1] != "content"]  # Exclude 'content'
         
         cursor.execute(f"SELECT COUNT(*) FROM {table}")
         row_count = cursor.fetchone()[0]
