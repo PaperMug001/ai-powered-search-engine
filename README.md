@@ -1,13 +1,6 @@
-# SQL Query Generator (AI-powered)
+AI-Powered Searching with [SQL Query Generator](https://github.com/PaperMug001/sql-query-generator)
 
-This tool converts natural language into SQL queries for any SQLite database.
-It uses [OpenRouter](https://openrouter.ai/) models to translate user input into valid SQL. This can be used for searching without needing a search algorithm.
+The SQL Query Generator lets you search a database using natural language instead of writing SQL by hand.
+It works by converting plain English into valid SQL queries for any SQLite database, powered by OpenRouter models.
 
-## Setup
-
-```bash
-git clone https://github.com/yourname/sql-query-generator
-cd sql-query-generator
-pip install -r requirements.txt
-cp .env.example .env
-```
+We use this to simulate web-style searching over webpage databases—without needing a traditional search engine or algorithm.
